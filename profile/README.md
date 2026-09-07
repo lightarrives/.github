@@ -1,40 +1,63 @@
-# 知办AI · Zhiban AI
+<h1 align="center">Zhiban AI · 知办AI</h1>
 
-知办AI 是面向企业协同场景的 AI 数字员工平台。
+<p align="center">
+  An open platform for AI digital employees that actually get work done.
+  <br>
+  <sub>让 AI 成为可配置、可协作、可管理的数字员工</sub>
+</p>
 
-我们希望把企业使用 AI 所需要的账号、组织、对话、知识、文件、协同、自动化与治理能力连接在一起，让 AI 不只是一个聊天工具，而能成为可配置、可协作、可管理的数字员工。
+<p align="center">
+  <a href="https://www.zbwork.cn">Website</a> ·
+  <a href="https://docs.zbwork.cn">Docs</a> ·
+  <a href="https://github.com/orgs/zbwork/discussions">Discussions</a>
+</p>
 
-## 我们在构建什么
+---
 
-- **AI 数字员工**  
-  为销售、HR、法务、运营、数据分析等岗位配置专属 AI 员工，支持创建、调试、发布、权限配置、能力扩展与生命周期管理。
+## What we're building
 
-- **对话与多 Agent 协作**  
-  支持人与 AI 的一对一对话、群聊协作与任务分工；让不同专业能力的 AI 与团队成员共同完成复杂工作。
+Most enterprise AI stops at the chat box. It answers questions, but it can't reach your organization's accounts, knowledge, or tools — and nobody can see or govern what it actually did.
 
-- **知识、文件与工作工具**  
-  连接企业知识库、云盘、技能与应用，让 AI 能在授权范围内查资料、处理文件、生成交付物并提供可追溯的引用。
+**Zhiban AI** brings the things an AI needs in order to do real work into one platform: identity and permissions, knowledge and files, skills and tools, collaboration and audit. The goal is an AI that can be onboarded to a role, assigned real work, and held to the same boundaries as a teammate — not another assistant in a sidebar.
 
-- **开放平台与运行时**  
-  通过 Agent Bus、开放 API 与 SDK，支持第三方系统、自建 Agent 和不同运行时接入知办AI。
+## Core capabilities
 
-- **企业级治理**  
-  围绕组织、角色、权限、审计、配额、用量与成本管理，为团队协作和企业部署提供可控边界。
+**Digital employees** — Configure purpose-built AI employees for sales, HR, legal, ops, and analytics roles, across the full lifecycle: build, debug, publish, authorize, retire.
 
-- **多端工作体验**  
-  面向桌面端、移动端和管理后台提供一致的协作体验；社区版将优先开放桌面工作台与平台基础能力。
+**Multi-agent collaboration** — 1:1 conversations, or group workspaces where several AI employees and human teammates split a complex task between them.
 
-## 我们相信
+**Open runtime** — Agent Bus, open APIs, and SDKs let third-party systems and self-hosted agents plug in. No lock-in to a single model or runtime.
 
-1. **AI 应当能完成工作，而不只是回答问题。**
-2. **AI 应当成为团队成员，而不是孤立的工具。**
-3. **企业使用 AI 必须有清晰的数据、权限与审计边界。**
-4. **开放协议、SDK 与社区共建，才能形成长期生态。**
+**Enterprise governance** — Orgs, roles, permissions, audit trails, quotas, and cost controls, so every action an AI takes has a boundary and a record.
 
-## 开源项目
+## Repositories
 
-- **Zhiban AI** — AI 数字员工平台社区版，正在筹备发布。
+| Repository | Description | Status |
+|---|---|---|
+| [zhiban-ai](https://github.com/zbwork/zhiban-ai) | Digital employee platform, community edition | Coming soon |
 
-## 社区参与
+The community edition ships the desktop workspace and core platform first. ⭐ Star or watch this org to hear about it the day it lands.
 
-欢迎通过 GitHub Issues、Discussions 和 Pull Requests 参与共建。
+## Contributing
+
+Open an issue for bugs and feature requests, start a discussion for design and use cases, or send a pull request. Integration case studies, SDK ports, and documentation translations are just as welcome.
+
+---
+
+<details>
+<summary><b>中文</b></summary>
+
+<br>
+
+大多数企业 AI 停在「聊天框」里——它能回答问题，但拿不到组织的账号、知识和工具，也没人看得见、管得住它做了什么。
+
+**知办AI** 把 AI 干活真正需要的东西收敛成一套平台：身份与权限、知识与文件、技能与工具、协作与审计。目标是让 AI 从一个助手，变成一名可以入职、被分配岗位、受制度约束的数字员工。
+
+- **数字员工** — 为销售、HR、法务、运营等岗位配置专属 AI 员工，覆盖创建、调试、发布、授权到下线的完整生命周期
+- **多 Agent 协作** — 人与 AI 一对一对话，或在群聊中由多个 AI 与团队成员分工完成复杂任务
+- **开放运行时** — 通过 Agent Bus、开放 API 与 SDK 接入第三方系统和自建 Agent，不绑定单一模型或运行时
+- **企业级治理** — 组织、角色、权限、审计、配额与成本管理，让 AI 的每一次行动都有边界、有记录
+
+社区版将优先开放桌面工作台与平台基础能力，即将开源。Star 或 Watch 本组织，开源时第一时间收到通知。
+
+</details>
