@@ -1,63 +1,11 @@
-<h1 align="center">Zhiban AI · 知办AI</h1>
+# Light Arrives
 
-<p align="center">
-  An open platform for AI digital employees that actually get work done.
-  <br>
-  <sub>让 AI 成为可配置、可协作、可管理的数字员工</sub>
-</p>
+我们希望每个人都能选适合自己的模型，把 AI 用在每天要做的事情上。工具应该容易装，数据存在哪里、任务交给哪个模型，也应该由使用者决定。
 
-<p align="center">
-  <a href="https://www.zbwork.cn">Website</a> ·
-  <a href="https://docs.zbwork.cn">Docs</a> ·
-  <a href="https://github.com/orgs/zbwork/discussions">Discussions</a>
-</p>
+## ReadyAgent
 
----
+ReadyAgent 是一款开源桌面工作区。你可以在 Mac 或 Windows 上装好 Codex 和 Claude Code，接入自己选择的模型服务，再把任务交给数字员工。对话、员工配置和技能保存在本机，模型推理由所选服务商提供。
 
-## What we're building
+从一份材料开始就行：把会议笔记交给数字员工整理成摘要，或用演示技能做成可编辑的 PPT。经常重复的工作可以设为定时任务，之后在工作区查看每次的运行记录。
 
-Most enterprise AI stops at the chat box. It answers questions, but it can't reach your organization's accounts, knowledge, or tools — and nobody can see or govern what it actually did.
-
-**Zhiban AI** brings the things an AI needs in order to do real work into one platform: identity and permissions, knowledge and files, skills and tools, collaboration and audit. The goal is an AI that can be onboarded to a role, assigned real work, and held to the same boundaries as a teammate — not another assistant in a sidebar.
-
-## Core capabilities
-
-**Digital employees** — Configure purpose-built AI employees for sales, HR, legal, ops, and analytics roles, across the full lifecycle: build, debug, publish, authorize, retire.
-
-**Multi-agent collaboration** — 1:1 conversations, or group workspaces where several AI employees and human teammates split a complex task between them.
-
-**Open runtime** — Agent Bus, open APIs, and SDKs let third-party systems and self-hosted agents plug in. No lock-in to a single model or runtime.
-
-**Enterprise governance** — Orgs, roles, permissions, audit trails, quotas, and cost controls, so every action an AI takes has a boundary and a record.
-
-## Repositories
-
-| Repository | Description | Status |
-|---|---|---|
-| [zhiban-ai](https://github.com/zbwork/zhiban-ai) | Digital employee platform, community edition | Coming soon |
-
-The community edition ships the desktop workspace and core platform first. ⭐ Star or watch this org to hear about it the day it lands.
-
-## Contributing
-
-Open an issue for bugs and feature requests, start a discussion for design and use cases, or send a pull request. Integration case studies, SDK ports, and documentation translations are just as welcome.
-
----
-
-<details>
-<summary><b>中文</b></summary>
-
-<br>
-
-大多数企业 AI 停在「聊天框」里——它能回答问题，但拿不到组织的账号、知识和工具，也没人看得见、管得住它做了什么。
-
-**知办AI** 把 AI 干活真正需要的东西收敛成一套平台：身份与权限、知识与文件、技能与工具、协作与审计。目标是让 AI 从一个助手，变成一名可以入职、被分配岗位、受制度约束的数字员工。
-
-- **数字员工** — 为销售、HR、法务、运营等岗位配置专属 AI 员工，覆盖创建、调试、发布、授权到下线的完整生命周期
-- **多 Agent 协作** — 人与 AI 一对一对话，或在群聊中由多个 AI 与团队成员分工完成复杂任务
-- **开放运行时** — 通过 Agent Bus、开放 API 与 SDK 接入第三方系统和自建 Agent，不绑定单一模型或运行时
-- **企业级治理** — 组织、角色、权限、审计、配额与成本管理，让 AI 的每一次行动都有边界、有记录
-
-社区版将优先开放桌面工作台与平台基础能力，即将开源。Star 或 Watch 本组织，开源时第一时间收到通知。
-
-</details>
+[访问官网](https://lightarrives.com/) · [ReadyAgent 源码](https://github.com/lightarrives/ReadyAgent) · [数字员工模板](https://github.com/lightarrives/agents) · [技能库](https://github.com/lightarrives/skills)
